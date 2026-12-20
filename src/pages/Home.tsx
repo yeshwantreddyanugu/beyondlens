@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Cta, Img, Reveal } from '../components/Bits'
 import Lazy3D from '../components/Lazy3D'
-import { categories, photo, site } from '../data/site'
+import { categories, folder, site } from '../data/site'
 import { useSeo } from '../hooks/useSeo'
 import { Link } from 'react-router-dom'
-const hero = [photo('hero1', 'Cinematic wedding portrait', 1920, 1080), photo('hero2', 'Golden hour couple', 1920, 1080), photo('hero3', 'Editorial portrait', 1920, 1080)]
+const hero = folder('hero', 'Cinematic photograph')
 export default function Home() {
   useSeo('Luxury Cinematic Photography', 'BeyondLens by Yash: cinematic wedding, pre-wedding, portrait and fashion photography. Beyond what your eyes can see.')
   const [i, setI] = useState(0)

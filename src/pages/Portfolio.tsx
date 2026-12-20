@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { categories, extraCategories, photo } from '../data/site'
+import { categories, extraCategories, extraCover } from '../data/site'
 import { Img, Reveal } from '../components/Bits'
 import { useSeo } from '../hooks/useSeo'
 export default function Portfolio() {
@@ -11,6 +11,6 @@ export default function Portfolio() {
         <Img p={c.photos[0]} className="w-full transition-all duration-1000 group-hover:scale-105 group-hover:brightness-75" />
         <div className="absolute inset-x-0 bottom-0 p-6"><p className="eyebrow">0{n + 1}</p><h2 className="h text-4xl md:text-6xl">{c.name}</h2></div></Link></Reveal>))}</div>
     <p className="eyebrow mt-24 mb-6">Also</p>
-    <div className="flex gap-4 overflow-x-auto pb-4">{extraCategories.map((n, i) => (<div key={n} className="relative shrink-0 w-72"><Img p={photo(`x${i}`, `${n} photography`, 800, 1000)} className="w-full" /><span className="absolute bottom-3 left-3 h text-3xl">{n}</span></div>))}</div>
+    <div className="flex gap-4 overflow-x-auto pb-4">{extraCategories.map(n => (<div key={n} className="relative shrink-0 w-72"><Img p={extraCover(n)} className="w-full" /><span className="absolute bottom-3 left-3 h text-3xl">{n}</span></div>))}</div>
     <p className="text-ivory/50 text-sm mt-3">Travel and Cinematic pages coming soon.</p></div>)
 }
