@@ -1,6 +1,6 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { stories } from '../data/site'
-import { Cta, Reveal } from '../components/Bits'
+import { Cta, Img, Reveal } from '../components/Bits'
 import { Gallery } from '../components/Lightbox'
 import { useSeo } from '../hooks/useSeo'
 export function Stories() {

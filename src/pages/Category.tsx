@@ -1,7 +1,7 @@
 import { Navigate } from 'react-router-dom'
 import { categories } from '../data/site'
 import { Gallery } from '../components/Lightbox'
-import { Cta, Reveal } from '../components/Bits'
+import { Cta, Img, Reveal } from '../components/Bits'
 import { useSeo } from '../hooks/useSeo'
 export default function Category({ slug }: { slug: string }) {
   const c = categories.find(x => x.slug === slug)
