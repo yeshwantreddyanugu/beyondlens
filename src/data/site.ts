@@ -4,7 +4,7 @@ export interface Story { slug: string; title: string; category: string; date?: s
 export interface Service { name: string; blurb: string; photo: Photo }
 export const site = {
   brand: 'BEYONDLENS', photographer: 'Yash', phone: '+91 7995532779', phoneRaw: '917995532779',
-  email: 'yeshwantreddyanugu@gmail.com', instagram: 'https://www.instagram.com/', // TODO: set your Instagram URL
+  email: 'yeshwantreddyanugu@gmail.com', instagram: 'https://www.instagram.com/beyondlensz/', // TODO: set your Instagram URL
   tagline: 'Beyond What Your Eyes Can See.', closing: 'Some moments pass. The photographs stay forever.',
 }
 import manifest from './manifest.json'

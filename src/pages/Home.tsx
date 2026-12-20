@@ -11,10 +11,9 @@ export default function Home() {
   const [i, setI] = useState(0)
   useEffect(() => { const t = setInterval(() => setI(v => (v + 1) % hero.length), 6000); return () => clearInterval(t) }, [])
   return (<>
-    <section className="relative h-screen min-h-[600px] overflow-hidden">
+    <section className="relative h-[100svh] min-h-[600px] overflow-hidden">
       <AnimatePresence mode="sync"><motion.div key={i} className="absolute inset-0" initial={{ opacity: 0, scale: 1.08 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 2 }}>
-        <img src={hero[i].src} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-50 blur-2xl md:hidden" />
-<img src={hero[i].src} alt={hero[i].alt} width={hero[i].w} height={hero[i].h} fetchPriority={i === 0 ? 'high' : 'auto'} className="relative h-full w-full object-contain object-[center_22%] md:object-cover md:object-center" /></motion.div></AnimatePresence>
+        <img src={hero[i].src} alt={hero[i].alt} width={hero[i].w} height={hero[i].h} fetchPriority={i === 0 ? 'high' : 'auto'} className="h-full w-full object-cover object-center" /></motion.div></AnimatePresence>
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-ink/60" />
       <div className="relative z-10 h-full flex flex-col justify-end px-5 md:px-10 pb-16 md:pb-24 max-w-[1600px] mx-auto">
         <p className="eyebrow mb-4">{site.brand}</p>
