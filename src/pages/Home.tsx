@@ -13,7 +13,8 @@ export default function Home() {
   return (<>
     <section className="relative h-screen min-h-[600px] overflow-hidden">
       <AnimatePresence mode="sync"><motion.div key={i} className="absolute inset-0" initial={{ opacity: 0, scale: 1.08 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 2 }}>
-        <Img p={hero[i]} eager={i === 0} className="h-full w-full" /></motion.div></AnimatePresence>
+        <img src={hero[i].src} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-50 blur-2xl md:hidden" />
+<img src={hero[i].src} alt={hero[i].alt} width={hero[i].w} height={hero[i].h} fetchPriority={i === 0 ? 'high' : 'auto'} className="relative h-full w-full object-contain object-[center_22%] md:object-cover md:object-center" /></motion.div></AnimatePresence>
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-ink/60" />
       <div className="relative z-10 h-full flex flex-col justify-end px-5 md:px-10 pb-16 md:pb-24 max-w-[1600px] mx-auto">
         <p className="eyebrow mb-4">{site.brand}</p>
@@ -29,7 +30,7 @@ export default function Home() {
       <p className="eyebrow mb-8">Selected Work</p>
       <div className="grid grid-cols-2 md:grid-cols-6 gap-3 md:gap-5">{categories.map((c, n) => (
         <Reveal key={c.slug} d={n * .05}><Link to={`/portfolio/${c.slug}`} className={`group relative block overflow-hidden ${n % 3 === 0 ? 'md:col-span-3' : 'md:col-span-3'}`}>
-          <Img p={c.photos[0]} className="w-full transition-transform duration-1000 group-hover:scale-105" />
+          <img src={c.photos[0].thumb} alt={c.photos[0].alt} loading="lazy" className="aspect-[2/3] w-full object-cover transition-transform duration-1000 group-hover:scale-105" />
           <span className="absolute bottom-4 left-4 h text-3xl md:text-4xl">{c.name}</span></Link></Reveal>))}</div></section>
     <section className="text-center mt-32 px-5"><h2 className="h text-5xl md:text-7xl">Have a story worth capturing?</h2><div className="mt-8"><Cta to="/contact" solid>Enquire</Cta></div></section></>)
 }
