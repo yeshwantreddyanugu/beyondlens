@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme{--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:"Inter",system-ui,sans-serif;--color-ink:#0b0b0b;--color-char:#1a1a19;--color-ivory:#f4efe6;--color-beige:#d9cdb8;--color-gold:#b8975a}
+html{background:#0b0b0b;color:#f4efe6;font-family:var(--font-sans);scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden}
+:focus-visible{outline:2px solid #b8975a;outline-offset:3px}
+.h{font-family:var(--font-serif);font-weight:300;letter-spacing:-.01em;line-height:.95}
+.eyebrow{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:#b8975a}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(pointer:fine){.cur{cursor:none}}
