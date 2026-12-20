@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Cta, Img, Reveal } from '../components/Bits'
+import { Cta, Reveal } from '../components/Bits'
 import Lazy3D from '../components/Lazy3D'
 import { categories, folder, site } from '../data/site'
 import { useSeo } from '../hooks/useSeo'
