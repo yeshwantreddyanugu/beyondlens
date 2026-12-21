@@ -9,7 +9,7 @@ const Stories = lazy(() => import('./pages/Stories').then(m => ({ default: m.Sto
 const StoryDetails = lazy(() => import('./pages/Stories').then(m => ({ default: m.StoryDetails })))
 const Services = lazy(() => import('./pages/Services')); const Contact = lazy(() => import('./pages/Contact'))
 
-const launchAt = new Date((import.meta.env.VITE_LAUNCH_DATE as string | undefined) ?? '2027-01-01T00:00:00+05:30')
+const launchAt = new Date((import.meta.env.VITE_LAUNCH_DATE as string | undefined) ?? '2027-01-01T11:00:00+05:30')
 const PREVIEW_WORD = 'beyondlensz-preview' // change this to your own secret word
 const isPreview = (): boolean => {
   try {
