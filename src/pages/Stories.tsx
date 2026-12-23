@@ -4,7 +4,7 @@ import { Cta, Img, Reveal } from '../components/Bits'
 import { Gallery } from '../components/Lightbox'
 import { useSeo } from '../hooks/useSeo'
 export function Stories() {
-  useSeo('Stories', 'Photography stories and selected projects from BeyondLens.')
+  useSeo('Stories', 'Photography stories and selected projects from BeyondLensz.')
   return (<div className="pt-36 mx-auto max-w-[1400px] px-5 md:px-10"><p className="eyebrow">Stories</p><h1 className="h text-6xl md:text-9xl mt-4">Told in Light</h1>
     <div className="mt-20 space-y-24">{stories.map((s, n) => (<Reveal key={s.slug}><Link to={`/stories/${s.slug}`} className={`group grid md:grid-cols-2 gap-8 items-center ${n % 2 ? 'md:[&>*:first-child]:order-2' : ''}`}>
       <div className="overflow-hidden"><Img p={s.photos[0]} className="w-full transition-transform duration-1000 group-hover:scale-105" /></div>

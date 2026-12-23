@@ -10,5 +10,4 @@ export const Img = ({ p, eager = false, className = '' }: { p: Photo; eager?: bo
 export const Cta = ({ to, children, solid = false }: { to: string; children: ReactNode; solid?: boolean }) => (
   <Link to={to} className={`inline-block px-7 py-3 text-xs uppercase tracking-[.25em] border transition-colors ${solid ? 'bg-gold text-ink border-gold hover:bg-ivory' : 'border-ivory/40 hover:border-gold hover:text-gold'}`}>{children}</Link>)
 export const Logo = ({ className = '' }: { className?: string }) => (
-  <span className={`inline-flex items-center gap-2 font-serif tracking-[.35em] ${className}`}>
-    <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="#b8975a" strokeWidth="3" /><circle cx="32" cy="32" r="9" fill="#b8975a" /></svg>BEYOND<span className="text-gold">LENS</span></span>)
+  <img src="/images/logo/logo-light.png" alt="BeyondLensz" width={648} height={223} className={`h-11 md:h-14 w-auto ${className}`} />)

@@ -10,7 +10,7 @@ export default function About() {
       <div className="md:col-span-5"><Img p={one('about/yash.webp', 'Portrait of Yash, photographer')} className="w-full" /></div>
       <div className="md:col-span-6 md:col-start-7 md:mt-32 space-y-6 text-ivory/80 leading-relaxed"><Reveal>
         <h2 className="h text-4xl text-ivory">Hello, I'm Yash.</h2>
-        <p className="mt-6">BeyondLens is my way of looking past the pose and into the feeling. I believe a photograph should be remembered for what it made you feel, not only what it showed.</p>
+        <p className="mt-6">BeyondLensz is my way of looking past the pose and into the feeling. I believe a photograph should be remembered for what it made you feel, not only what it showed.</p>
         <p className="mt-6">My approach is quiet and observant: natural light, honest moments and a patient eye for the in-between seconds.</p></Reveal></div></div>
     <section className="mt-32"><p className="eyebrow mb-6">Behind the scenes &amp; personal work</p><Gallery photos={folder('about/gallery', 'Behind the scenes')} /></section>
     <div className="text-center mt-24"><Cta to="/contact" solid>Let's talk</Cta></div></div>)

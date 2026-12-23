@@ -10,7 +10,7 @@ const StoryDetails = lazy(() => import('./pages/Stories').then(m => ({ default: 
 const Services = lazy(() => import('./pages/Services')); const Contact = lazy(() => import('./pages/Contact'))
 
 const launchAt = new Date((import.meta.env.VITE_LAUNCH_DATE as string | undefined) ?? '2027-01-01T11:00:00+05:30')
-const PREVIEW_WORD = 'beyondlensz-preview' // change this to your own secret word
+const PREVIEW_WORD = 'beyondlensz' // change this to your own secret word
 const isPreview = (): boolean => {
   try {
     if (new URLSearchParams(window.location.search).get('preview') === PREVIEW_WORD) sessionStorage.setItem('bl-preview', '1')
@@ -19,7 +19,8 @@ const isPreview = (): boolean => {
 }
 
 export default function App() {
-  if (Date.now() < launchAt.getTime() && !isPreview()) {
+ /* if (Date.now() < launchAt.getTime() && !isPreview()) {*/
+    if (Date.now() < launchAt.getTime() && !isPreview() && !import.meta.env.DEV) {
     return <Suspense fallback={<div className="h-screen bg-ink" />}><Launch target={launchAt.getTime()} /></Suspense>
   }
   return (<Suspense fallback={<div className="h-screen bg-ink" />}><Routes><Route element={<Layout />}>

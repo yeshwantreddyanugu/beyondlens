@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 export function useSeo(title: string, desc: string): void {
   useEffect(() => {
-    document.title = `${title} | BEYONDLENS`
+    document.title = `${title} | BEYONDLENSZ`
     const set = (sel: string, make: () => HTMLElement, attr: string, val: string) => {
       let el = document.head.querySelector<HTMLElement>(sel); if (!el) { el = make(); document.head.appendChild(el) } ; el.setAttribute(attr, val) }
     const meta = (k: string, n: string) => () => { const m = document.createElement('meta'); m.setAttribute(k, n); return m }

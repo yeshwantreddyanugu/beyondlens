@@ -3,7 +3,7 @@ import { categories, extraCategories, extraCover } from '../data/site'
 import { Img, Reveal } from '../components/Bits'
 import { useSeo } from '../hooks/useSeo'
 export default function Portfolio() {
-  useSeo('Portfolio', 'Browse BeyondLens photography across weddings, pre-weddings, portraits, couples, events and fashion.')
+  useSeo('Portfolio', 'Browse BeyondLensz photography across weddings, pre-weddings, portraits, couples, events and fashion.')
   return (<div className="pt-36 mx-auto max-w-[1600px] px-5 md:px-10">
     <p className="eyebrow">Portfolio</p><h1 className="h text-6xl md:text-9xl mt-4">The Work</h1>
     <div className="mt-16 grid md:grid-cols-12 gap-4 md:gap-6">{categories.map((c, n) => (

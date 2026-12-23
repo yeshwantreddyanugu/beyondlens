@@ -7,7 +7,7 @@ import { useSeo } from '../hooks/useSeo'
 import { Link } from 'react-router-dom'
 const hero = folder('hero', 'Cinematic photograph')
 export default function Home() {
-  useSeo('Luxury Cinematic Photography', 'BeyondLens by Yash: cinematic wedding, pre-wedding, portrait and fashion photography. Beyond what your eyes can see.')
+  useSeo('Luxury Cinematic Photography', 'BeyondLensz by Yash: cinematic wedding, pre-wedding, portrait and fashion photography. Beyond what your eyes can see.')
   const [i, setI] = useState(0)
   useEffect(() => { const t = setInterval(() => setI(v => (v + 1) % hero.length), 6000); return () => clearInterval(t) }, [])
   return (<>

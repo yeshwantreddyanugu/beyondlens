@@ -8,7 +8,7 @@ export default function Layout() {
   const [scrolled, setS] = useState(false); const [open, setOpen] = useState(false); const loc = useLocation()
   useEffect(() => { const f = () => setS(window.scrollY > 40); f(); window.addEventListener('scroll', f, { passive: true }); return () => window.removeEventListener('scroll', f) }, [])
   useEffect(() => setOpen(false), [loc.pathname])
-  const wa = `https://wa.me/${site.phoneRaw}?text=${encodeURIComponent('Hi Yash, I found BeyondLens and would like to enquire about a photography session.')}`
+  const wa = `https://wa.me/${site.phoneRaw}?text=${encodeURIComponent('Hi Yash, I found BeyondLensz and would like to enquire about a photography session.')}`
   return (<>
     <a href="#main" className="sr-only focus:not-sr-only fixed z-[200] top-2 left-2 bg-gold text-ink p-2">Skip to content</a>
     <header className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${scrolled || open ? 'bg-ink/85 backdrop-blur py-3' : 'py-6'}`}>
@@ -31,6 +31,6 @@ export default function Layout() {
           <a className="flex gap-2 hover:text-gold" href={site.instagram} target="_blank" rel="noreferrer"><Instagram size={16} />Instagram</a>
           <a className="flex gap-2 hover:text-gold" href={wa} target="_blank" rel="noreferrer"><MessageCircle size={16} />WhatsApp</a></div></div>
       <p className="h text-3xl md:text-5xl text-center mt-20 italic text-beige">{site.closing}</p>
-      <p className="text-center text-xs text-ivory/40 mt-10">© {new Date().getFullYear()} BeyondLens. All rights reserved.</p>
+      <p className="text-center text-xs text-ivory/40 mt-10">© {new Date().getFullYear()} BeyondLensz. All rights reserved.</p>
     </footer></>)
 }

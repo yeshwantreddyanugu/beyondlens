@@ -16,7 +16,7 @@ const schema = z.object({
 type Form = z.infer<typeof schema>
 const endpoint = import.meta.env.VITE_FORM_ENDPOINT as string | undefined
 export default function Contact() {
-  useSeo('Contact', 'Book a session or send an enquiry to BeyondLens by Yash.')
+  useSeo('Contact', 'Book a session or send an enquiry to BeyondLensz by Yash.')
   const [params] = useSearchParams(); const [status, setStatus] = useState<'idle' | 'ok' | 'err'>('idle'); const [err, setErr] = useState('')
   const { register, handleSubmit, reset, formState: { errors, isSubmitting } } = useForm<Form>({ resolver: zodResolver(schema), defaultValues: { type: params.get('type') ?? '' } })
   const onSubmit = async (v: Form) => {
@@ -25,13 +25,13 @@ export default function Contact() {
     try { const r = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(v) })
       if (!r.ok) throw new Error(); setStatus('ok'); reset() } catch { setErr('Something went wrong. Please try again or contact us directly.'); setStatus('err') }
   }
-  const wa = `https://wa.me/${site.phoneRaw}?text=${encodeURIComponent('Hi Yash, I would like to enquire about a photography session with BeyondLens.')}`
+  const wa = `https://wa.me/${site.phoneRaw}?text=${encodeURIComponent('Hi Yash, I would like to enquire about a photography session with BeyondLensz.')}`
   const field = 'w-full bg-transparent border-b border-ivory/30 py-3 focus:border-gold outline-none'
   const L = ({ id, label, e, children }: { id: string; label: string; e?: string; children: React.ReactNode }) => (<div><label htmlFor={id} className="eyebrow">{label}</label>{children}{e && <p role="alert" className="text-sm text-red-400 mt-1">{e}</p>}</div>)
   return (<div className="pt-36 mx-auto max-w-[1400px] px-5 md:px-10 grid md:grid-cols-2 gap-16">
     <div><p className="eyebrow">Contact</p><h1 className="h text-6xl md:text-8xl mt-4">Have a Story Worth Capturing?</h1>
       <p className="mt-6 text-ivory/70">Let's turn your beautiful moments into timeless memories.</p>
-      <dl className="mt-10 space-y-2 text-ivory/80"><div><dt className="inline eyebrow">Photographer </dt><dd className="inline">Yash</dd></div><div><dt className="inline eyebrow">Brand </dt><dd className="inline">BeyondLens</dd></div></dl>
+      <dl className="mt-10 space-y-2 text-ivory/80"><div><dt className="inline eyebrow">Photographer </dt><dd className="inline">Yash</dd></div><div><dt className="inline eyebrow">Brand </dt><dd className="inline">BeyondLensz</dd></div></dl>
       <div className="mt-6 space-y-3"><a className="flex gap-3 hover:text-gold" href={`tel:${site.phone.replace(/\s/g, '')}`}><Phone size={18} />{site.phone}</a>
         <a className="flex gap-3 hover:text-gold" href={`mailto:${site.email}`}><Mail size={18} />{site.email}</a>
         <a className="flex gap-3 hover:text-gold" href={wa} target="_blank" rel="noreferrer"><MessageCircle size={18} />WhatsApp enquiry</a>

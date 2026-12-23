@@ -3,7 +3,7 @@ export interface Category { slug: string; name: string; intro: string; photos: P
 export interface Story { slug: string; title: string; category: string; date?: string; blurb: string; text: string[]; photos: Photo[] }
 export interface Service { name: string; blurb: string; photo: Photo }
 export const site = {
-  brand: 'BEYONDLENS', photographer: 'Yash', phone: '+91 7995532779', phoneRaw: '917995532779',
+  brand: 'BEYONDLENSZ', photographer: 'Yash', phone: '+91 7995532779', phoneRaw: '917995532779',
   email: 'yeshwantreddyanugu@gmail.com', instagram: 'https://www.instagram.com/beyondlensz/', // TODO: set your Instagram URL
   tagline: 'Beyond What Your Eyes Can See.', closing: 'Some moments pass. The photographs stay forever.',
 }
