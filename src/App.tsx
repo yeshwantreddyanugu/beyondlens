@@ -19,8 +19,8 @@ const isPreview = (): boolean => {
 }
 
 export default function App() {
- /* if (Date.now() < launchAt.getTime() && !isPreview()) {*/
-    if (Date.now() < launchAt.getTime() && !isPreview() && !import.meta.env.DEV) {
+       if (Date.now() < launchAt.getTime() && !isPreview()) {
+    // if (Date.now() < launchAt.getTime() && !isPreview() && !import.meta.env.DEV) {
     return <Suspense fallback={<div className="h-screen bg-ink" />}><Launch target={launchAt.getTime()} /></Suspense>
   }
   return (<Suspense fallback={<div className="h-screen bg-ink" />}><Routes><Route element={<Layout />}>
