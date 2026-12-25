@@ -27,7 +27,7 @@ export default function Contact() {
   }
   const wa = `https://wa.me/${site.phoneRaw}?text=${encodeURIComponent('Hi Yash, I would like to enquire about a photography session with BeyondLensz.')}`
   const field = 'w-full bg-transparent border-b border-ivory/30 py-3 focus:border-gold outline-none'
-  const L = ({ id, label, e, children }: { id: string; label: string; e?: string; children: React.ReactNode }) => (<div><label htmlFor={id} className="eyebrow">{label}</label>{children}{e && <p role="alert" className="text-sm text-red-400 mt-1">{e}</p>}</div>)
+  const L = ({ id, label, e, children }: { id: string; label: string; e?: string; children: React.ReactNode }) => (<div><label htmlFor={id} className="eyebrow">{label}</label>{children}{e && <p role="alert" className="text-sm text-red-700 mt-1">{e}</p>}</div>)
   return (<div className="pt-36 mx-auto max-w-[1400px] px-5 md:px-10 grid md:grid-cols-2 gap-16">
     <div><p className="eyebrow">Contact</p><h1 className="h text-6xl md:text-8xl mt-4">Have a Story Worth Capturing?</h1>
       <p className="mt-6 text-ivory/70">Let's turn your beautiful moments into timeless memories.</p>
@@ -44,5 +44,5 @@ export default function Contact() {
       <div className="grid grid-cols-2 gap-6"><L id="date" label="Event date"><input id="date" type="date" className={field} {...register('date')} /></L><L id="location" label="Location"><input id="location" className={field} {...register('location')} /></L></div>
       <L id="message" label="Message *" e={errors.message?.message}><textarea id="message" rows={4} className={field} {...register('message')} /></L>
       <button disabled={isSubmitting} className="px-8 py-3 bg-gold text-ink text-xs uppercase tracking-[.25em] disabled:opacity-50">{isSubmitting ? 'Sending…' : 'Send Enquiry'}</button>
-      <p role="status" aria-live="polite" className={status === 'ok' ? 'text-gold' : 'text-red-400'}>{status === 'ok' ? 'Thank you. Your enquiry has been sent, and Yash will be in touch soon.' : status === 'err' ? err : ''}</p></form></div>)
+      <p role="status" aria-live="polite" className={status === 'ok' ? 'text-gold' : 'text-red-700'}>{status === 'ok' ? 'Thank you. Your enquiry has been sent, and Yash will be in touch soon.' : status === 'err' ? err : ''}</p></form></div>)
 }
