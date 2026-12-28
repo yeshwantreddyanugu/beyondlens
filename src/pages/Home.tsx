@@ -197,7 +197,7 @@ export default function Home() {
 
           {/* EXPLORE PORTFOLIO BUTTON */}
           {/* EXPLORE PORTFOLIO BUTTON */}
-          <div className="-translate-y-24">
+          <div className="-translate-y-8">
             <motion.div {...rise(1)}>
               <Link
                 to="/portfolio"
@@ -205,7 +205,7 @@ export default function Home() {
                  inline-block
                  border border-ivory/60
                  bg-white/5
-        px-8 py-3.5
+        px-2 py-3.5
         text-[.7rem]
         uppercase
         tracking-[.35em]
