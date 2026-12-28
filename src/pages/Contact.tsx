@@ -27,7 +27,7 @@ export default function Contact() {
   }
   const wa = `https://wa.me/${site.phoneRaw}?text=${encodeURIComponent('Hi Yash, I would like to enquire about a photography session with BeyondLensz.')}`
   const field = 'w-full bg-transparent border-b border-ivory/30 py-3 focus:border-gold outline-none'
-  const L = ({ id, label, e, children }: { id: string; label: string; e?: string; children: React.ReactNode }) => (<div><label htmlFor={id} className="eyebrow">{label}</label>{children}{e && <p role="alert" className="text-sm text-red-700 mt-1">{e}</p>}</div>)
+  const L = ({ id, label, e, children }: { id: string; label: string; e?: string; children: React.ReactNode }) => (<div><label htmlFor={id} className="eyebrow">{label}</label>{children}{e && <p role="alert" className="text-sm text-red-400 mt-1">{e}</p>}</div>)
   return (<div className="pt-36 mx-auto max-w-[1400px] px-5 md:px-10 grid md:grid-cols-2 gap-16">
     <div><p className="eyebrow">Contact</p><h1 className="h text-6xl md:text-8xl mt-4">Have a Story Worth Capturing?</h1>
       <p className="mt-6 text-ivory/70">Let's turn your beautiful moments into timeless memories.</p>
