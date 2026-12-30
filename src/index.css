@@ -1,8 +1,8 @@
 @import "tailwindcss";
-@theme{--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:"Inter",system-ui,sans-serif;--color-ink:#0b0b0b;--color-char:#1a1a19;--color-ivory:#f4efe6;--color-beige:#d9cdb8;--color-gold:#b8975a}
+@theme{--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:"Inter",system-ui,sans-serif;--color-ink:#efe3d0;--color-char:#e2d1b8;--color-ivory:#2f2a24;--color-beige:#5c5043;--color-gold:#8f6b35}
 html{background:var(--color-ink);color:var(--color-ivory);font-family:var(--font-sans);scroll-behavior:smooth}
 body{margin:0;overflow-x:hidden}
-::selection{background:#b8975a;color:#0b0b0b}
+::selection{background:#8f6b35;color:#efe3d0}
 :focus-visible{outline:2px solid var(--color-gold);outline-offset:3px}
 .h{font-family:var(--font-serif);font-weight:300;letter-spacing:-.01em;line-height:.95}
 .eyebrow{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--color-gold)}

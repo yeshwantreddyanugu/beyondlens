@@ -9,5 +9,5 @@ export const Img = ({ p, eager = false, className = '' }: { p: Photo; eager?: bo
     className={`bg-char object-cover ${className}`} style={{ aspectRatio: `${p.w}/${p.h}` }} />)
 export const Cta = ({ to, children, solid = false }: { to: string; children: ReactNode; solid?: boolean }) => (
   <Link to={to} className={`inline-block px-7 py-3 text-xs uppercase tracking-[.25em] border transition-colors ${solid ? 'bg-gold text-ink border-gold hover:bg-ivory' : 'border-ivory/40 hover:border-gold hover:text-gold'}`}>{children}</Link>)
-export const Logo = ({ className = '' }: { className?: string }) => (
-  <img src="/images/logo/logo-light.png" alt="BeyondLensz" width={648} height={223} className={`h-11 md:h-14 w-auto ${className}`} />)
+export const Logo = ({ className = '', light = false }: { className?: string; light?: boolean }) => (
+  <img src={light ? '/images/logo/logo-light.png' : '/images/logo/logo-dark.png'} alt="BeyondLensz" width={648} height={223} className={`h-11 md:h-14 w-auto ${className}`} />)
