@@ -10,6 +10,6 @@ for (const p of walk(ROOT)) {
   const m = await sharp(p).metadata(); const sw = (m.orientation ?? 1) >= 5
   out[key] = { w: sw ? m.height : m.width, h: sw ? m.width : m.height }
   const t = join(THUMBS, key.replace(/\.\w+$/, '.webp'))
-  if (!existsSync(t) || statSync(t).mtimeMs < statSync(p).mtimeMs) { mkdirSync(dirname(t), { recursive: true }); await sharp(p).rotate().resize(700, 700, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 72 }).toFile(t) }
+  if (true) { mkdirSync(dirname(t), { recursive: true }); await sharp(p).rotate().resize(700, 700, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 72 }).toFile(t) }
 }
 writeFileSync('src/data/manifest.json', JSON.stringify(out, null, 1)); console.log(`images: ${Object.keys(out).length}`)

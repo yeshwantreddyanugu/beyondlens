@@ -3,8 +3,8 @@ export interface Category { slug: string; name: string; intro: string; photos: P
 export interface Story { slug: string; title: string; category: string; date?: string; blurb: string; text: string[]; photos: Photo[] }
 export interface Service { name: string; blurb: string; photo: Photo }
 export const site = {
-  brand: 'BEYONDLENSZ', photographer: 'Yash', phone: '+91 7995532779', phoneRaw: '917995532779',
-  email: 'yeshwantreddyanugu@gmail.com', instagram: 'https://www.instagram.com/beyondlensz/', // TODO: set your Instagram URL
+  brand: 'BEYONDLENSZ', photographer: 'Bhaskar', phone: '+91 9000145405', phoneRaw: '919000145405',
+  email: 'beyondlensess@gmail.com', instagram: 'https://www.instagram.com/beyondlensz/', // TODO: set your Instagram URL
   tagline: 'Beyond What Your Eyes Can See.', closing: 'Some moments pass. The photographs stay forever.',
 }
 import manifest from './manifest.json'
@@ -19,8 +19,10 @@ export const categories: Category[] = [
   ['pre-weddings', 'Pre-Weddings', 'Before the day arrives, a story begins.'],
   ['portraits', 'Portraits', 'Faces, light and the person beneath.'],
   ['couples', 'Couples', 'Two people, one unhurried frame.'],
+  ['birthday', 'Birthday', 'Candles, laughter and the joy of another year.'],
   ['events', 'Events', 'The energy of a room, preserved.'],
   ['fashion', 'Fashion', 'Form, texture and attitude.'],
+  ['travel', 'Travel', 'Places and moments found along the way.'],
 ].map(([slug, name, intro]) => ({ slug, name, intro, photos: folder(`portfolio/${slug}`, name) }))
 export const extraCategories = ['Travel', 'Cinematic Photography']
 export const extraCover = (n: string): Photo => folder(`portfolio/${n.toLowerCase().split(' ')[0]}`, n)[0]

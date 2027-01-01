@@ -60,7 +60,7 @@ export default function About() {
             <p className="mt-6">
               To turn that instinct into a disciplined craft,
               I pursued a Bachelor of Fine Arts (BFA) in
-              Photography at Sri Venkateshvara College.
+              Photography at Sri Venkateshwara College of fine arts.
               There, I learned to read light, build a frame
               with purpose, and trust patience over guesswork.
             </p>
@@ -70,13 +70,9 @@ export default function About() {
               on real assignments working as a photographer
               at Infinitum Media, photographing candid weddings
               and commercial projects by my own, and completing
-              an internship at Good Storied.
-            </p>
-
-            <p className="mt-6">
-              Each shoot taught me how to stay calm when
-              moments move fast and how to spot the photograph
-              before it disappears.
+              an internship at Good Storied. Each shoot taught
+              me how to stay calm when moments move fast and
+              how to spot the photograph before it disappears.
             </p>
 
             <p className="mt-6">
@@ -88,21 +84,20 @@ export default function About() {
 
             <p className="mt-6">
               I cover weddings, pre-wedding shoots,
-              engagements, portraits, and commercial
-              assignments.
+              engagements, portraits, and commercial assignments.
             </p>
 
             <p className="mt-6">
               Whether I'm moving quietly through a family
-              celebration or lighting a clean commercial
-              shot, I keep things relaxed so you never feel
-              stiff or overly posed.
+              celebration or lighting a clean commercial shot,
+              I keep things relaxed so you never feel stiff
+              or overly posed.
             </p>
 
             <p className="mt-6">
-              Good photographs don't come from forcing a
-              smile. They come from trusting the moment
-              and clicking at the right second.
+              Good photographs don't come from forcing a smile
+              — they come from trusting the moment and clicking
+              at the right second.
             </p>
 
           </Reveal>
