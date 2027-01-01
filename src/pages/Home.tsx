@@ -31,16 +31,18 @@ export default function Home() {
           <motion.p {...rise(.4)} className="text-[.65rem] uppercase tracking-[.4em] text-[#eadcc3] sm:text-xs">Capturing moments that last forever</motion.p>
           <motion.h1 {...rise(.6)} className="h mt-5 text-[clamp(2.4rem,min(10vw,11vh),6.5rem)]">Every Moment Has<br />a <em className="text-[#eadcc3]">Story</em> to Tell</motion.h1>
           <motion.p {...rise(.8)} className="mt-5 max-w-md text-sm text-white/85 sm:text-base">Timeless photography, heartfelt stories, and beautiful memories captured with elegance.</motion.p>
-          <motion.div {...rise(1)} className="mt-8">
-            <Link to="/portfolio" className="inline-block border border-white/60 bg-white/5 px-8 py-3.5 text-[.7rem] uppercase tracking-[.35em] text-white backdrop-blur-sm transition-colors duration-500 hover:bg-white/15 hover:text-[#eadcc3]">Explore Portfolio</Link>
-          </motion.div>
         </div>
-        <motion.ul {...rise(1.2)} className="flex flex-wrap items-center justify-center gap-x-7 gap-y-2">
-          {links.map(({ label, href, Icon, external }) => (
-            <li key={label}><a href={href} aria-label={label} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-              className="flex items-center gap-2 p-2 text-white/85 transition-all duration-300 hover:-translate-y-0.5 hover:text-[#eadcc3]"><Icon size={18} aria-hidden="true" />
-              <span className="hidden text-[.65rem] uppercase tracking-[.25em] sm:inline">{label}</span></a></li>))}
-        </motion.ul>
+        <div className="flex flex-col items-center gap-12">
+          <motion.div {...rise(1)}>
+            <Link to="/portfolio" className="inline-block border border-white/60 bg-white/5 px-6 py-2.5 text-[.6rem] uppercase tracking-[.3em] text-white backdrop-blur-sm transition-colors duration-500 hover:bg-white/15 hover:text-[#eadcc3]">Explore Portfolio</Link>
+          </motion.div>
+          <motion.ul {...rise(1.2)} className="flex flex-wrap items-center justify-center gap-x-7 gap-y-2">
+            {links.map(({ label, href, Icon, external }) => (
+              <li key={label}><a href={href} aria-label={label} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                className="flex items-center gap-2 p-2 text-white/85 transition-all duration-300 hover:-translate-y-0.5 hover:text-[#eadcc3]"><Icon size={18} aria-hidden="true" />
+                <span className="hidden text-[.65rem] uppercase tracking-[.25em] sm:inline">{label}</span></a></li>))}
+          </motion.ul>
+        </div>
       </div>
     </section>)
 }
