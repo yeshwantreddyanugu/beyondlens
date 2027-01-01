@@ -3,7 +3,7 @@ export interface SocialLinks { instagram: string; youtube: string; whatsapp: str
 // One place to update every social/contact link on the site.
 export const social: SocialLinks = {
   instagram: 'https://www.instagram.com/beyondlensz', // TODO: replace with your Instagram profile
-  youtube: 'https://www.youtube.com/@YOUR_YOUTUBE_CHANNEL', // TODO: replace with your YouTube channel
+  youtube: 'https://www.youtube.com/@beyondlensz', // TODO: replace with your YouTube channel
   whatsapp: `https://wa.me/${site.phoneRaw}?text=${encodeURIComponent('Hi Bhaskar, I would like to enquire about a photography session with BeyondLensz.')}`,
   email: `mailto:${site.email}`,
 }
