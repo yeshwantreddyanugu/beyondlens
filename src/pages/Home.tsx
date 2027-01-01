@@ -26,7 +26,7 @@ export default function Home() {
       </picture>
       <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/30 to-black/70" />
       <div className="relative z-10 flex h-full flex-col items-center justify-between px-6 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-[max(1.25rem,env(safe-area-inset-top))] text-center">
-        <motion.div {...rise(.2)}><Logo light /></motion.div>
+        <motion.div {...rise(.2)} className="self-start"><Logo light /></motion.div>
         <div className="flex flex-col items-center">
           <motion.p {...rise(.4)} className="text-[.65rem] uppercase tracking-[.4em] text-[#eadcc3] sm:text-xs">Capturing moments that last forever</motion.p>
           <motion.h1 {...rise(.6)} className="h mt-5 text-[clamp(2.4rem,min(10vw,11vh),6.5rem)]">Every Moment Has<br />a <em className="text-[#eadcc3]">Story</em> to Tell</motion.h1>
